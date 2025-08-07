@@ -1,0 +1,532 @@
+/* Claude API Keys Component Styles */
+
+/* Light theme variables (default) */
+:root {
+	--claude-bg-color: #ffffff;
+	--claude-text-color: #2c3e50;
+	--claude-secondary-text: #6c757d;
+	--claude-border-color: #e1e5e9;
+	--claude-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	--claude-input-bg: #ffffff;
+	--claude-input-border: #e1e5e9;
+	--claude-input-text: #2c3e50;
+	--claude-display-bg: #f8f9fa;
+	--claude-info-bg: #f8f9fa;
+	--claude-error-bg: #f8d7da;
+	--claude-error-text: #721c24;
+	--claude-error-border: #f5c6cb;
+	--claude-success-bg: #d4edda;
+	--claude-success-text: #155724;
+	--claude-success-border: #c3e6cb;
+	--claude-button-primary-bg: #007bff;
+	--claude-button-primary-hover: #0056b3;
+	--claude-button-danger-bg: #dc3545;
+	--claude-button-danger-hover: #c82333;
+	--claude-button-secondary-bg: #6c757d;
+	--claude-button-secondary-hover: #5a6268;
+	--claude-button-text: #ffffff;
+	--claude-disabled-bg: #6c757d;
+	--claude-disabled-text: #6c757d;
+	--claude-overlay-bg: rgba(0, 0, 0, 0.5);
+	--claude-modal-bg: #ffffff;
+	--claude-modal-text: #2c3e50;
+	--claude-modal-secondary: #6c757d;
+}
+
+/* Dark theme variables */
+.claude-keys-container.dark {
+	--claude-bg-color: #1a1a1a;
+	--claude-text-color: #e1e5e9;
+	--claude-secondary-text: #adb5bd;
+	--claude-border-color: #333;
+	--claude-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+	--claude-input-bg: #2d2d2d;
+	--claude-input-border: #444;
+	--claude-input-text: #e1e5e9;
+	--claude-display-bg: #2d2d2d;
+	--claude-info-bg: #2d2d2d;
+	--claude-error-bg: #2d1b1b;
+	--claude-error-text: #f8d7da;
+	--claude-error-border: #4a2c2c;
+	--claude-success-bg: #1b2d1b;
+	--claude-success-text: #d4edda;
+	--claude-success-border: #2c4a2c;
+	--claude-button-primary-bg: #4dabf7;
+	--claude-button-primary-hover: #3b8fd9;
+	--claude-button-danger-bg: #e74c3c;
+	--claude-button-danger-hover: #c0392b;
+	--claude-button-secondary-bg: #6c757d;
+	--claude-button-secondary-hover: #5a6268;
+	--claude-button-text: #ffffff;
+	--claude-disabled-bg: #6c757d;
+	--claude-disabled-text: #adb5bd;
+	--claude-overlay-bg: rgba(0, 0, 0, 0.5);
+	--claude-modal-bg: #2d2d2d;
+	--claude-modal-text: #e1e5e9;
+	--claude-modal-secondary: #adb5bd;
+}
+
+.claude-keys-container {
+	padding: 1.5rem;
+	border-radius: 8px;
+	transition: all 0.3s ease;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	background: var(--claude-bg-color);
+	border: 1px solid var(--claude-border-color);
+	color: var(--claude-text-color);
+}
+
+.claude-keys-container {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+		"Ubuntu", "Cantarell", sans-serif;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+	border-radius: 12px;
+	transition: all 0.3s ease;
+	background: var(--claude-bg-color);
+	color: var(--claude-text-color);
+	border: 1px solid var(--claude-border-color);
+	box-shadow: var(--claude-card-shadow);
+}
+
+.claude-keys-header {
+	margin-bottom: 2rem;
+}
+
+.claude-keys-title {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 0.5rem;
+}
+
+.claude-keys-title h3 {
+	margin: 0;
+	font-size: 1.5rem;
+	font-weight: 600;
+}
+
+.claude-keys-description {
+	margin: 0;
+	color: var(--claude-secondary-text);
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+.claude-keys-content {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.api-key-section {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+
+.api-key-label {
+	font-weight: 600;
+	font-size: 0.95rem;
+	color: var(--claude-text-color);
+}
+
+.api-key-input-container {
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+.api-key-input {
+	flex: 1;
+	padding: 0.75rem 1rem;
+	border: 2px solid var(--claude-input-border);
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+	transition: all 0.2s ease;
+	background: var(--claude-input-bg);
+	color: var(--claude-input-text);
+}
+
+.api-key-input:focus {
+	outline: none;
+	border-color: var(--claude-button-primary-bg);
+	box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.api-key-input:disabled {
+	background: var(--claude-disabled-bg);
+	color: var(--claude-disabled-text);
+	cursor: not-allowed;
+}
+
+.visibility-toggle {
+	position: absolute;
+	right: 0.75rem;
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 0.25rem;
+	border-radius: 4px;
+	transition: background-color 0.2s ease;
+	font-size: 1.1rem;
+}
+
+.visibility-toggle:hover {
+	background: rgba(0, 0, 0, 0.05);
+}
+
+.claude-keys-container.dark .visibility-toggle:hover {
+	background: rgba(255, 255, 255, 0.1);
+}
+
+.visibility-toggle:disabled {
+	cursor: not-allowed;
+	opacity: 0.5;
+}
+
+.api-key-display {
+	position: relative;
+	display: flex;
+	align-items: center;
+	padding: 0.75rem 1rem;
+	border: 2px solid var(--claude-border-color);
+	border-radius: 6px;
+	background: var(--claude-display-bg);
+	color: var(--claude-secondary-text);
+	font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+	font-size: 0.95rem;
+}
+
+.masked-key {
+	flex: 1;
+	letter-spacing: 0.5px;
+	font-weight: 500;
+}
+
+.key-status {
+	margin-left: 1rem;
+	font-size: 0.85rem;
+	font-weight: 500;
+}
+
+.key-status:contains("✅") {
+	color: #28a745;
+}
+
+.key-status:contains("⚠️") {
+	color: #ffc107;
+}
+
+.api-key-help {
+	margin: 0;
+	font-size: 0.85rem;
+	color: var(--claude-secondary-text);
+	line-height: 1.4;
+}
+
+.api-key-link {
+	color: var(--claude-button-primary-bg);
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.api-key-link:hover {
+	text-decoration: underline;
+}
+
+.claude-keys-actions {
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+}
+
+.save-button {
+	padding: 0.75rem 1.5rem;
+	background: var(--claude-button-primary-bg);
+	color: var(--claude-button-text);
+	border: none;
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	min-width: 120px;
+}
+
+.save-button:hover:not(:disabled) {
+	background: var(--claude-button-primary-hover);
+	transform: translateY(-1px);
+}
+
+.save-button:active:not(:disabled) {
+	transform: translateY(0);
+}
+
+.save-button:disabled {
+	background: var(--claude-disabled-bg);
+	cursor: not-allowed;
+	transform: none;
+}
+
+.remove-button {
+	padding: 0.75rem 1.5rem;
+	background: var(--claude-button-danger-bg);
+	color: var(--claude-button-text);
+	border: none;
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	min-width: 120px;
+}
+
+.remove-button:hover:not(:disabled) {
+	background: var(--claude-button-danger-hover);
+	transform: translateY(-1px);
+}
+
+.remove-button:active:not(:disabled) {
+	transform: translateY(0);
+}
+
+.remove-button:disabled {
+	background: var(--claude-disabled-bg);
+	cursor: not-allowed;
+	transform: none;
+}
+
+.error-message {
+	padding: 0.75rem 1rem;
+	background: var(--claude-error-bg);
+	border: 1px solid var(--claude-error-border);
+	border-radius: 6px;
+	color: var(--claude-error-text);
+	font-size: 0.9rem;
+	line-height: 1.4;
+}
+
+.success-message {
+	padding: 0.75rem 1rem;
+	background: var(--claude-success-bg);
+	border: 1px solid var(--claude-success-border);
+	border-radius: 6px;
+	color: var(--claude-success-text);
+	font-size: 0.9rem;
+	line-height: 1.4;
+}
+
+.remove-confirmation {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+}
+
+.confirmation-content {
+	background: var(--claude-modal-bg);
+	border-radius: 8px;
+	padding: 2rem;
+	max-width: 400px;
+	width: 90%;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.confirmation-content h4 {
+	margin: 0 0 1rem 0;
+	font-size: 1.25rem;
+	font-weight: 600;
+	color: var(--claude-button-danger-bg);
+}
+
+.confirmation-content p {
+	margin: 0 0 1.5rem 0;
+	color: var(--claude-modal-secondary);
+	line-height: 1.5;
+}
+
+.confirmation-actions {
+	display: flex;
+	gap: 1rem;
+	justify-content: flex-end;
+}
+
+.confirm-button {
+	padding: 0.75rem 1.5rem;
+	background: var(--claude-button-danger-bg);
+	color: var(--claude-button-text);
+	border: none;
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.confirm-button:hover:not(:disabled) {
+	background: var(--claude-button-danger-hover);
+}
+
+.confirm-button:disabled {
+	background: var(--claude-disabled-bg);
+	cursor: not-allowed;
+}
+
+.cancel-button {
+	padding: 0.75rem 1.5rem;
+	background: var(--claude-button-secondary-bg);
+	color: var(--claude-button-text);
+	border: none;
+	border-radius: 6px;
+	font-size: 0.95rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.cancel-button:hover:not(:disabled) {
+	background: var(--claude-button-secondary-hover);
+}
+
+.cancel-button:disabled {
+	background: var(--claude-disabled-bg);
+	cursor: not-allowed;
+}
+
+.claude-keys-info {
+	margin-top: 1rem;
+	padding: 1rem;
+	background: var(--claude-info-bg);
+	border-radius: 6px;
+	border-left: 4px solid var(--claude-button-primary-bg);
+}
+
+.claude-keys-info h4 {
+	margin: 0 0 0.75rem 0;
+	font-size: 1rem;
+	font-weight: 600;
+	color: var(--claude-text-color);
+}
+
+.claude-keys-info ul {
+	margin: 0;
+	padding-left: 1.25rem;
+	list-style-type: disc;
+	color: var(--claude-secondary-text);
+}
+
+.claude-keys-info li {
+	margin-bottom: 0.5rem;
+	line-height: 1.4;
+}
+
+.claude-keys-info li:last-child {
+	margin-bottom: 0;
+}
+
+/* Loading and error states */
+.loading-overlay {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 40px;
+	color: var(--claude-secondary-text);
+	transition: color 0.3s ease;
+}
+
+.spinner {
+	border: 3px solid #f3f3f3;
+	border-top: 3px solid #6366f1;
+	border-radius: 50%;
+	width: 24px;
+	height: 24px;
+	animation: spin 1s linear infinite;
+	margin-right: 12px;
+}
+
+@keyframes spin {
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
+}
+
+@media (max-width: 768px) {
+	.claude-keys-container {
+		padding: 1rem;
+	}
+
+	.claude-keys-title h3 {
+		font-size: 1.25rem;
+	}
+
+	.claude-keys-actions {
+		flex-direction: column;
+		gap: 0.75rem;
+	}
+
+	.save-button,
+	.remove-button {
+		width: 100%;
+		min-width: auto;
+	}
+
+	.confirmation-actions {
+		flex-direction: column;
+	}
+
+	.confirm-button,
+	.cancel-button {
+		width: 100%;
+	}
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+	.claude-keys-container {
+		border: 2px solid var(--claude-text-color);
+	}
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+	.claude-keys-container,
+	.claude-keys-title h3,
+	.claude-keys-description,
+	.api-key-label,
+	.api-key-input,
+	.visibility-toggle,
+	.api-key-display,
+	.masked-key,
+	.api-key-help,
+	.save-button,
+	.remove-button,
+	.error-message,
+	.success-message,
+	.confirmation-content,
+	.confirmation-content h4,
+	.confirmation-content p,
+	.confirm-button,
+	.cancel-button,
+	.claude-keys-info,
+	.claude-keys-info h4,
+	.claude-keys-info li,
+	.loading-overlay {
+		transition: none;
+	}
+
+	.spinner {
+		animation: none;
+	}
+}

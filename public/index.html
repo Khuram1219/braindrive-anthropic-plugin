@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>BrainDrive Claude Plugin</title>
+		<style>
+			body {
+				font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+					"Oxygen", "Ubuntu", "Cantarell", sans-serif;
+				margin: 0;
+				padding: 20px;
+				background-color: #f5f5f5;
+				color: #333;
+			}
+			.container {
+				max-width: 800px;
+				margin: 0 auto;
+				background: white;
+				padding: 30px;
+				border-radius: 12px;
+				box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+			}
+			.header {
+				text-align: center;
+				margin-bottom: 30px;
+			}
+			.header h1 {
+				color: #6366f1;
+				margin-bottom: 10px;
+			}
+			.header p {
+				color: #666;
+				font-size: 16px;
+			}
+			.info-section {
+				background: #f8f9fa;
+				padding: 20px;
+				border-radius: 8px;
+				margin-bottom: 20px;
+			}
+			.info-section h3 {
+				color: #333;
+				margin-top: 0;
+			}
+			.feature-list {
+				list-style: none;
+				padding: 0;
+			}
+			.feature-list li {
+				padding: 8px 0;
+				border-bottom: 1px solid #eee;
+			}
+			.feature-list li:last-child {
+				border-bottom: none;
+			}
+			.feature-list li:before {
+				content: "✅ ";
+				color: #10b981;
+			}
+			.warning {
+				background: #fef3c7;
+				border: 1px solid #f59e0b;
+				color: #92400e;
+				padding: 15px;
+				border-radius: 8px;
+				margin: 20px 0;
+			}
+			.warning:before {
+				content: "⚠️ ";
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<div class="header">
+				<h1>🧠 BrainDrive Claude Plugin</h1>
+				<p>
+					Configure your Claude API key to access Anthropic's Claude AI models
+				</p>
+			</div>
+
+			<div class="info-section">
+				<h3>What is Claude?</h3>
+				<p>
+					Claude is a family of AI models developed by Anthropic, designed to be
+					helpful, harmless, and honest. Claude models are known for their
+					strong reasoning capabilities, safety features, and ability to handle
+					complex tasks across various domains.
+				</p>
+			</div>
+
+			<div class="info-section">
+				<h3>Available Models</h3>
+				<ul class="feature-list">
+					<li>
+						<strong>Claude 3.5 Sonnet:</strong> Most capable model for complex
+						tasks
+					</li>
+					<li>
+						<strong>Claude 3.5 Haiku:</strong> Fast and efficient for simple
+						tasks
+					</li>
+					<li>
+						<strong>Claude 3 Opus:</strong> Most powerful model for advanced
+						reasoning
+					</li>
+					<li>
+						<strong>Claude 3.5 Sonnet 2024-10-22:</strong> Latest version with
+						improved capabilities
+					</li>
+					<li><strong>And more</strong> Claude models from Anthropic</li>
+				</ul>
+			</div>
+
+			<div class="info-section">
+				<h3>Features</h3>
+				<ul class="feature-list">
+					<li>Secure API key storage with encryption</li>
+					<li>Automatic key validation</li>
+					<li>Masked key display for security</li>
+					<li>Easy key management and removal</li>
+					<li>User-scoped access control</li>
+					<li>Integration with BrainDrive chat system</li>
+					<li>Theme support (light/dark mode)</li>
+					<li>Comprehensive error handling</li>
+				</ul>
+			</div>
+
+			<div class="warning">
+				<strong>Important:</strong> This plugin requires a Claude API key. You
+				can get one at
+				<a href="https://console.anthropic.com/" target="_blank"
+					>https://console.anthropic.com/</a
+				>
+			</div>
+
+			<div class="info-section">
+				<h3>How to Use</h3>
+				<ol>
+					<li>
+						Get your Claude API key from
+						<a href="https://console.anthropic.com/" target="_blank"
+							>Anthropic Console</a
+						>
+					</li>
+					<li>Install this plugin in BrainDrive</li>
+					<li>Enter your API key in the settings (starts with sk-ant-)</li>
+					<li>Start using Claude models in the chat module</li>
+				</ol>
+			</div>
+
+			<div class="info-section">
+				<h3>API Key Format</h3>
+				<p>Claude API keys follow this format:</p>
+				<ul>
+					<li>Start with <code>sk-ant-</code></li>
+					<li>Minimum length: 26 characters</li>
+					<li>No spaces or special characters</li>
+				</ul>
+			</div>
+		</div>
+	</body>
+</html>
